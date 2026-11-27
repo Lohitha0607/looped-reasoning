@@ -1,0 +1,8 @@
+*.pt
+*.partial
+__pycache__/
+.env
+weights/
+data/
+*.json
+.DS_Store
