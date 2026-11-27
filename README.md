@@ -27,6 +27,9 @@ Code for the blog post **"Watching a looped transformer think: where the hidden 
 | `inkling/tuned_collect.py`, `inkling/tuned_train.py` | a tuned lens for Inkling (per-layer translators trained against the model's own final prediction) |
 | `inkling/lenses.py` | helper from [ndif-team/looped-lens-challenge](https://github.com/ndif-team/looped-lens-challenge) (MIT) |
 
+## Trained tuned lens
+The trained lens (12 layer visits) is on Hugging Face: [loh0607/inkling-2-mini-tuned-lens](https://huggingface.co/loh0607/inkling-2-mini-tuned-lens), in this repo's format and in the [tuned-lens](https://github.com/AlignmentResearch/tuned-lens) collection's format.
+
 ## Running the Inkling scripts
 They need an NDIF API key (`NDIF_API_KEY`, from login.ndif.us) and `nnsight`; the model runs on NDIF, not locally. `sweep.py` and `skip_loops.py` also use the practice questions from the Looped Lens Challenge repo, and `tuned_collect.py` uses TinyStories text. Inkling's weights are not included here: get them from Thinking Machines.
 
